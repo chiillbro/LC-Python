@@ -1590,6 +1590,7 @@ LeetCode DSA Practice with Python
 ## Union-Find
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/chiillbro/LC-Python/tree/master/2076-process-restricted-friend-requests) |
 | [3666-minimum-operations-to-equalize-binary-string](https://github.com/chiillbro/LC-Python/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 ## Data Stream
 |  |
@@ -1599,4 +1600,8 @@ LeetCode DSA Practice with Python
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/chiillbro/LC-Python/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/chiillbro/LC-Python/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
