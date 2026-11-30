@@ -1,7 +1,7 @@
 class Cashier:
 
     def __init__(self, n: int, discount: int, products: list[int], prices: list[int]):
-        self.products_to_price = {id: prices[i] for i, id in enumerate(products)}
+        self.products_to_price = {id: price for id, price in zip(products, prices)}
         self.discount = discount
         self.n = n
         self.customers_till_now = 0
@@ -9,7 +9,7 @@ class Cashier:
     def getBill(self, product: list[int], amount: list[int]) -> float:
         self.customers_till_now += 1
 
-        bill = sum(self.products_to_price[product[i]] * qty for i, qty in enumerate(amount))
+        bill = sum(self.products_to_price[id] * qty for qty, id in zip(amount, product))
 
         if self.customers_till_now % self.n == 0:
             bill = bill * ((100 - self.discount) / 100)
