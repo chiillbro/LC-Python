@@ -15,8 +15,6 @@ class Solution:
         for i in range(n):
             root = uf.find(i)
             
-            if root not in root_indices:
-                root_indices[root] = []
             root_indices[root].append(i)
         
         
