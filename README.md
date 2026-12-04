@@ -544,6 +544,7 @@ LeetCode DSA Practice with Python
 | [2699-count-the-number-of-fair-pairs](https://github.com/chiillbro/LC-Python/tree/master/2699-count-the-number-of-fair-pairs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/chiillbro/LC-Python/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/chiillbro/LC-Python/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chiillbro/LC-Python/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -808,6 +809,7 @@ LeetCode DSA Practice with Python
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/chiillbro/LC-Python/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3797-design-spreadsheet](https://github.com/chiillbro/LC-Python/tree/master/3797-design-spreadsheet) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/chiillbro/LC-Python/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chiillbro/LC-Python/tree/master/3884-first-matching-character-from-both-ends) |
 | [3893-generate-tag-for-video-caption](https://github.com/chiillbro/LC-Python/tree/master/3893-generate-tag-for-video-caption) |
 ## Sorting
 |  |
