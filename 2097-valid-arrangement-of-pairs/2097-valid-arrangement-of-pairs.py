@@ -3,22 +3,21 @@ class Solution:
         graph = defaultdict(list)
         degree = defaultdict(int)
 
+
         for start, end in pairs:
             graph[start].append(end)
             degree[start] += 1
             degree[end] -= 1
 
-        
         start_node = pairs[0][0]
 
-        for node, count in degree.items():
-            if count == 1:
+        for node, deg in degree.items():
+            if deg == 1:
                 start_node = node
                 break
         
         stack = [start_node]
         ans = []
-
         while stack:
             node = stack[-1]
 
