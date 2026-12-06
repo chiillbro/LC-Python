@@ -146,6 +146,7 @@ LeetCode DSA Practice with Python
 | [2048-build-array-from-permutation](https://github.com/chiillbro/LC-Python/tree/master/2048-build-array-from-permutation) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/chiillbro/LC-Python/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2089-maximum-matrix-sum](https://github.com/chiillbro/LC-Python/tree/master/2089-maximum-matrix-sum) |
+| [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
 | [2118-maximum-earnings-from-taxi](https://github.com/chiillbro/LC-Python/tree/master/2118-maximum-earnings-from-taxi) |
 | [2144-maximum-difference-between-increasing-elements](https://github.com/chiillbro/LC-Python/tree/master/2144-maximum-difference-between-increasing-elements) |
 | [2150-kth-smallest-product-of-two-sorted-arrays](https://github.com/chiillbro/LC-Python/tree/master/2150-kth-smallest-product-of-two-sorted-arrays) |
@@ -974,6 +975,7 @@ LeetCode DSA Practice with Python
 | [1382-balance-a-binary-search-tree](https://github.com/chiillbro/LC-Python/tree/master/1382-balance-a-binary-search-tree) |
 | [1442-number-of-operations-to-make-network-connected](https://github.com/chiillbro/LC-Python/tree/master/1442-number-of-operations-to-make-network-connected) |
 | [1753-path-with-minimum-effort](https://github.com/chiillbro/LC-Python/tree/master/1753-path-with-minimum-effort) |
+| [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
 | [2400-minimum-score-after-removals-on-a-tree](https://github.com/chiillbro/LC-Python/tree/master/2400-minimum-score-after-removals-on-a-tree) |
 | [2793-count-the-number-of-complete-components](https://github.com/chiillbro/LC-Python/tree/master/2793-count-the-number-of-complete-components) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/chiillbro/LC-Python/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -1591,6 +1593,7 @@ LeetCode DSA Practice with Python
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/chiillbro/LC-Python/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
@@ -1627,6 +1630,7 @@ LeetCode DSA Practice with Python
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/chiillbro/LC-Python/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/chiillbro/LC-Python/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -1647,4 +1651,12 @@ LeetCode DSA Practice with Python
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/chiillbro/LC-Python/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
