@@ -9,9 +9,10 @@ class Solution:
         
 
         for i in range(n-m+1):
-            to_compare = s[i:i+m]
             matches = 0
-            for char, target in zip(sub, to_compare):
+            for j in range(m):
+                char = sub[j]
+                target = s[i+j]
                 if (char != target) and (target not in mappings_look_up[char]):
                     break
                 matches += 1
