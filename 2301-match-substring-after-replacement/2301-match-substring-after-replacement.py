@@ -13,7 +13,7 @@ class Solution:
             for j in range(m):
                 char = sub[j]
                 target = s[i+j]
-                if (char != target) and (target not in mappings_look_up[char]):
+                if (char != target) and (target not in mappings_look_up.get(char, ())):
                     break
                 matches += 1
             
