@@ -551,6 +551,7 @@ LeetCode DSA Practice with Python
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/chiillbro/LC-Python/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/chiillbro/LC-Python/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/chiillbro/LC-Python/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -821,6 +822,7 @@ LeetCode DSA Practice with Python
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/chiillbro/LC-Python/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/chiillbro/LC-Python/tree/master/3884-first-matching-character-from-both-ends) |
 | [3893-generate-tag-for-video-caption](https://github.com/chiillbro/LC-Python/tree/master/3893-generate-tag-for-video-caption) |
+| [3983-subsequence-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
