@@ -240,6 +240,7 @@ LeetCode DSA Practice with Python
 | [3693-climbing-stairs-ii](https://github.com/chiillbro/LC-Python/tree/master/3693-climbing-stairs-ii) |
 | [3719-longest-balanced-subarray-i](https://github.com/chiillbro/LC-Python/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/chiillbro/LC-Python/tree/master/3721-longest-balanced-subarray-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3733-length-of-longest-v-shaped-diagonal-segment](https://github.com/chiillbro/LC-Python/tree/master/3733-length-of-longest-v-shaped-diagonal-segment) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/chiillbro/LC-Python/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3743-reschedule-meetings-for-maximum-free-time-i](https://github.com/chiillbro/LC-Python/tree/master/3743-reschedule-meetings-for-maximum-free-time-i) |
@@ -594,6 +595,7 @@ LeetCode DSA Practice with Python
 | [3360-minimum-deletions-to-make-string-k-special](https://github.com/chiillbro/LC-Python/tree/master/3360-minimum-deletions-to-make-string-k-special) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/chiillbro/LC-Python/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3647-zero-array-transformation-iii](https://github.com/chiillbro/LC-Python/tree/master/3647-zero-array-transformation-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/chiillbro/LC-Python/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3743-reschedule-meetings-for-maximum-free-time-i](https://github.com/chiillbro/LC-Python/tree/master/3743-reschedule-meetings-for-maximum-free-time-i) |
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/chiillbro/LC-Python/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
@@ -878,6 +880,7 @@ LeetCode DSA Practice with Python
 | [3634-minimum-removals-to-balance-array](https://github.com/chiillbro/LC-Python/tree/master/3634-minimum-removals-to-balance-array) |
 | [3647-zero-array-transformation-iii](https://github.com/chiillbro/LC-Python/tree/master/3647-zero-array-transformation-iii) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/chiillbro/LC-Python/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3748-sort-matrix-by-diagonals](https://github.com/chiillbro/LC-Python/tree/master/3748-sort-matrix-by-diagonals) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/chiillbro/LC-Python/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Tree
@@ -1323,6 +1326,7 @@ LeetCode DSA Practice with Python
 | [3601-find-the-k-th-character-in-string-game-ii](https://github.com/chiillbro/LC-Python/tree/master/3601-find-the-k-th-character-in-string-game-ii) |
 | [3666-minimum-operations-to-equalize-binary-string](https://github.com/chiillbro/LC-Python/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 | [3682-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/chiillbro/LC-Python/tree/master/3682-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3754-maximum-manhattan-distance-after-k-changes](https://github.com/chiillbro/LC-Python/tree/master/3754-maximum-manhattan-distance-after-k-changes) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/chiillbro/LC-Python/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3840-find-x-value-of-array-ii](https://github.com/chiillbro/LC-Python/tree/master/3840-find-x-value-of-array-ii) |
