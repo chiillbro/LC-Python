@@ -256,6 +256,7 @@ LeetCode DSA Practice with Python
 | [3797-design-spreadsheet](https://github.com/chiillbro/LC-Python/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/chiillbro/LC-Python/tree/master/3827-implement-router) |
 | [3840-find-x-value-of-array-ii](https://github.com/chiillbro/LC-Python/tree/master/3840-find-x-value-of-array-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/chiillbro/LC-Python/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/chiillbro/LC-Python/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/chiillbro/LC-Python/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/chiillbro/LC-Python/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -1423,6 +1424,7 @@ LeetCode DSA Practice with Python
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/chiillbro/LC-Python/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/chiillbro/LC-Python/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/chiillbro/LC-Python/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/chiillbro/LC-Python/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
