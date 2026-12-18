@@ -226,6 +226,7 @@ LeetCode DSA Practice with Python
 | [3483-alternating-groups-ii](https://github.com/chiillbro/LC-Python/tree/master/3483-alternating-groups-ii) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/chiillbro/LC-Python/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/chiillbro/LC-Python/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chiillbro/LC-Python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3583-count-special-triplets](https://github.com/chiillbro/LC-Python/tree/master/3583-count-special-triplets) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/chiillbro/LC-Python/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
 | [3627-find-minimum-time-to-reach-last-room-i](https://github.com/chiillbro/LC-Python/tree/master/3627-find-minimum-time-to-reach-last-room-i) |
@@ -1147,6 +1148,7 @@ LeetCode DSA Practice with Python
 | [3423-maximum-sum-of-subsequence-with-non-adjacent-elements](https://github.com/chiillbro/LC-Python/tree/master/3423-maximum-sum-of-subsequence-with-non-adjacent-elements) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/chiillbro/LC-Python/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/chiillbro/LC-Python/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chiillbro/LC-Python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3618-find-the-original-typed-string-ii](https://github.com/chiillbro/LC-Python/tree/master/3618-find-the-original-typed-string-ii) |
 | [3640-trionic-array-ii](https://github.com/chiillbro/LC-Python/tree/master/3640-trionic-array-ii) |
 | [3648-find-the-maximum-number-of-fruits-collected](https://github.com/chiillbro/LC-Python/tree/master/3648-find-the-maximum-number-of-fruits-collected) |
@@ -1195,6 +1197,7 @@ LeetCode DSA Practice with Python
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/chiillbro/LC-Python/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/chiillbro/LC-Python/tree/master/3364-minimum-positive-sum-subarray) |
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/chiillbro/LC-Python/tree/master/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chiillbro/LC-Python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3618-find-the-original-typed-string-ii](https://github.com/chiillbro/LC-Python/tree/master/3618-find-the-original-typed-string-ii) |
 | [3639-zero-array-transformation-i](https://github.com/chiillbro/LC-Python/tree/master/3639-zero-array-transformation-i) |
 | [3643-zero-array-transformation-ii](https://github.com/chiillbro/LC-Python/tree/master/3643-zero-array-transformation-ii) |
@@ -1689,4 +1692,8 @@ LeetCode DSA Practice with Python
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/chiillbro/LC-Python/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chiillbro/LC-Python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
