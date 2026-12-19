@@ -3,12 +3,11 @@ class Solution:
         n = len(words)
         cur = 0
         for i in range(n):
-            word = words[i]
-            print(word)
-            print(s[cur:cur+len(word)])
             if cur == len(s):
                 return True
-            elif s[cur:cur+len(word)] != word:
+            word = words[i]
+            
+            if s[cur:cur+len(word)] != word:
                 return False
             else: cur += len(word)
         
