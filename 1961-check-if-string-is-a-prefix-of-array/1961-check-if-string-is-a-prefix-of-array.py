@@ -7,7 +7,8 @@ class Solution:
                 return True
             word = words[i]
             
-            if s[cur:cur+len(word)] != word:
+            # if s[cur:cur+len(word)] != word:
+            if not s.startswith(word, cur):
                 return False
             else: cur += len(word)
         
