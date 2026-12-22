@@ -17,11 +17,9 @@ class Solution:
                     to_remove = i
                     break
 
-            counter[to_remove] -= 1
-            if not counter[to_remove]:
-                counter.pop(to_remove)
+            counter.pop(to_remove)
 
-            res += 1
+            res += lowest
 
         return res
         
