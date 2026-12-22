@@ -507,6 +507,7 @@ LeetCode DSA Practice with Python
 | [3331-find-subtree-sizes-after-changes](https://github.com/chiillbro/LC-Python/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3360-minimum-deletions-to-make-string-k-special](https://github.com/chiillbro/LC-Python/tree/master/3360-minimum-deletions-to-make-string-k-special) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/chiillbro/LC-Python/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chiillbro/LC-Python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3548-find-the-count-of-good-integers](https://github.com/chiillbro/LC-Python/tree/master/3548-find-the-count-of-good-integers) |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/chiillbro/LC-Python/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3583-count-special-triplets](https://github.com/chiillbro/LC-Python/tree/master/3583-count-special-triplets) |
@@ -602,6 +603,7 @@ LeetCode DSA Practice with Python
 | [3307-find-the-maximum-sum-of-node-values](https://github.com/chiillbro/LC-Python/tree/master/3307-find-the-maximum-sum-of-node-values) |
 | [3360-minimum-deletions-to-make-string-k-special](https://github.com/chiillbro/LC-Python/tree/master/3360-minimum-deletions-to-make-string-k-special) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/chiillbro/LC-Python/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chiillbro/LC-Python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3647-zero-array-transformation-iii](https://github.com/chiillbro/LC-Python/tree/master/3647-zero-array-transformation-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/chiillbro/LC-Python/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
@@ -823,6 +825,7 @@ LeetCode DSA Practice with Python
 | [3396-valid-word](https://github.com/chiillbro/LC-Python/tree/master/3396-valid-word) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/chiillbro/LC-Python/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3462-vowels-game-in-a-string](https://github.com/chiillbro/LC-Python/tree/master/3462-vowels-game-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chiillbro/LC-Python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/chiillbro/LC-Python/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/chiillbro/LC-Python/tree/master/3569-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3617-find-the-original-typed-string-i](https://github.com/chiillbro/LC-Python/tree/master/3617-find-the-original-typed-string-i) |
@@ -891,6 +894,7 @@ LeetCode DSA Practice with Python
 | [3321-type-of-triangle](https://github.com/chiillbro/LC-Python/tree/master/3321-type-of-triangle) |
 | [3360-minimum-deletions-to-make-string-k-special](https://github.com/chiillbro/LC-Python/tree/master/3360-minimum-deletions-to-make-string-k-special) |
 | [3430-count-days-without-meetings](https://github.com/chiillbro/LC-Python/tree/master/3430-count-days-without-meetings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chiillbro/LC-Python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3634-minimum-removals-to-balance-array](https://github.com/chiillbro/LC-Python/tree/master/3634-minimum-removals-to-balance-array) |
 | [3647-zero-array-transformation-iii](https://github.com/chiillbro/LC-Python/tree/master/3647-zero-array-transformation-iii) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/chiillbro/LC-Python/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
@@ -1072,6 +1076,7 @@ LeetCode DSA Practice with Python
 | [3242-count-elements-with-maximum-frequency](https://github.com/chiillbro/LC-Python/tree/master/3242-count-elements-with-maximum-frequency) |
 | [3324-split-the-array](https://github.com/chiillbro/LC-Python/tree/master/3324-split-the-array) |
 | [3360-minimum-deletions-to-make-string-k-special](https://github.com/chiillbro/LC-Python/tree/master/3360-minimum-deletions-to-make-string-k-special) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chiillbro/LC-Python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3583-count-special-triplets](https://github.com/chiillbro/LC-Python/tree/master/3583-count-special-triplets) |
 | [3713-longest-balanced-substring-i](https://github.com/chiillbro/LC-Python/tree/master/3713-longest-balanced-substring-i) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/chiillbro/LC-Python/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
