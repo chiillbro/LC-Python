@@ -1,8 +1,5 @@
 class Solution:
     def minDeletion(self, s: str, k: int) -> int:
-        # s -> str, only lowercase letters
-        # k: int
-
         counter = Counter(s)
 
         if len(counter) <= k:
@@ -22,4 +19,3 @@ class Solution:
             res += lowest
 
         return res
-        
