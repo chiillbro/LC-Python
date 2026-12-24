@@ -1308,6 +1308,7 @@ LeetCode DSA Practice with Python
 | [0231-power-of-two](https://github.com/chiillbro/LC-Python/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/chiillbro/LC-Python/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/chiillbro/LC-Python/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/chiillbro/LC-Python/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/chiillbro/LC-Python/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/chiillbro/LC-Python/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/chiillbro/LC-Python/tree/master/0368-largest-divisible-subset) |
@@ -1650,6 +1651,7 @@ LeetCode DSA Practice with Python
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/chiillbro/LC-Python/tree/master/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/chiillbro/LC-Python/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [3462-vowels-game-in-a-string](https://github.com/chiillbro/LC-Python/tree/master/3462-vowels-game-in-a-string) |
 ## Probability and Statistics
