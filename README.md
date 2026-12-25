@@ -660,6 +660,7 @@ LeetCode DSA Practice with Python
 | [0547-number-of-provinces](https://github.com/chiillbro/LC-Python/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/chiillbro/LC-Python/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/chiillbro/LC-Python/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/chiillbro/LC-Python/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/chiillbro/LC-Python/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/chiillbro/LC-Python/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/chiillbro/LC-Python/tree/master/0721-accounts-merge) |
@@ -986,6 +987,7 @@ LeetCode DSA Practice with Python
 | [0572-subtree-of-another-tree](https://github.com/chiillbro/LC-Python/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/chiillbro/LC-Python/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/chiillbro/LC-Python/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/chiillbro/LC-Python/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/chiillbro/LC-Python/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/chiillbro/LC-Python/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/chiillbro/LC-Python/tree/master/0721-accounts-merge) |
@@ -1236,6 +1238,7 @@ LeetCode DSA Practice with Python
 | [0287-find-the-duplicate-number](https://github.com/chiillbro/LC-Python/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/chiillbro/LC-Python/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/chiillbro/LC-Python/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/chiillbro/LC-Python/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/chiillbro/LC-Python/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/chiillbro/LC-Python/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/chiillbro/LC-Python/tree/master/0868-binary-gap) |
@@ -1314,6 +1317,7 @@ LeetCode DSA Practice with Python
 | [0368-largest-divisible-subset](https://github.com/chiillbro/LC-Python/tree/master/0368-largest-divisible-subset) |
 | [0556-next-greater-element-iii](https://github.com/chiillbro/LC-Python/tree/master/0556-next-greater-element-iii) |
 | [0670-maximum-swap](https://github.com/chiillbro/LC-Python/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/chiillbro/LC-Python/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/chiillbro/LC-Python/tree/master/0679-24-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/chiillbro/LC-Python/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0797-rabbits-in-forest](https://github.com/chiillbro/LC-Python/tree/master/0797-rabbits-in-forest) |
