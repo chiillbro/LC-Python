@@ -5,7 +5,7 @@ class Solution:
         # total number of bulb combinations (on/off = 2 posibilities for every switch) = 2^(total number of switches) = 2^4 = 16
 
         # 0 to 15 = 16
-        # since the 0 to 15 integers are 4 bit binaries, I can assume a set bit as the on indicator of that switch
+        # since 0 to 15 integers are 4 bit binaries, I can just assume a set bit as the "on" indicator of that switch, so basically what I mean is I'm assuming the integer as a mask to track states of all 4 switches 
         for mask in range(16):
             k = bin(mask).count('1')
             
