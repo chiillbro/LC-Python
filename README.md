@@ -259,6 +259,7 @@ LeetCode DSA Practice with Python
 | [3797-design-spreadsheet](https://github.com/chiillbro/LC-Python/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/chiillbro/LC-Python/tree/master/3827-implement-router) |
 | [3840-find-x-value-of-array-ii](https://github.com/chiillbro/LC-Python/tree/master/3840-find-x-value-of-array-ii) |
+| [3842-toggle-light-bulbs](https://github.com/chiillbro/LC-Python/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/chiillbro/LC-Python/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/chiillbro/LC-Python/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/chiillbro/LC-Python/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -524,6 +525,7 @@ LeetCode DSA Practice with Python
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/chiillbro/LC-Python/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
 | [3797-design-spreadsheet](https://github.com/chiillbro/LC-Python/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/chiillbro/LC-Python/tree/master/3827-implement-router) |
+| [3842-toggle-light-bulbs](https://github.com/chiillbro/LC-Python/tree/master/3842-toggle-light-bulbs) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/chiillbro/LC-Python/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3934-smallest-unique-subarray](https://github.com/chiillbro/LC-Python/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
@@ -903,6 +905,7 @@ LeetCode DSA Practice with Python
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/chiillbro/LC-Python/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3748-sort-matrix-by-diagonals](https://github.com/chiillbro/LC-Python/tree/master/3748-sort-matrix-by-diagonals) |
+| [3842-toggle-light-bulbs](https://github.com/chiillbro/LC-Python/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/chiillbro/LC-Python/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Tree
 |  |
@@ -1630,6 +1633,7 @@ LeetCode DSA Practice with Python
 | [3561-resulting-string-after-adjacent-removals](https://github.com/chiillbro/LC-Python/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/chiillbro/LC-Python/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3790-fruits-into-baskets-ii](https://github.com/chiillbro/LC-Python/tree/master/3790-fruits-into-baskets-ii) |
+| [3842-toggle-light-bulbs](https://github.com/chiillbro/LC-Python/tree/master/3842-toggle-light-bulbs) |
 | [3893-generate-tag-for-video-caption](https://github.com/chiillbro/LC-Python/tree/master/3893-generate-tag-for-video-caption) |
 ## Geometry
 |  |
