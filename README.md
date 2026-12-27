@@ -846,6 +846,7 @@ LeetCode DSA Practice with Python
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/chiillbro/LC-Python/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/chiillbro/LC-Python/tree/master/3884-first-matching-character-from-both-ends) |
 | [3893-generate-tag-for-video-caption](https://github.com/chiillbro/LC-Python/tree/master/3893-generate-tag-for-video-caption) |
+| [3894-traffic-signal-color](https://github.com/chiillbro/LC-Python/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/chiillbro/LC-Python/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -1367,6 +1368,7 @@ LeetCode DSA Practice with Python
 | [3754-maximum-manhattan-distance-after-k-changes](https://github.com/chiillbro/LC-Python/tree/master/3754-maximum-manhattan-distance-after-k-changes) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/chiillbro/LC-Python/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3840-find-x-value-of-array-ii](https://github.com/chiillbro/LC-Python/tree/master/3840-find-x-value-of-array-ii) |
+| [3894-traffic-signal-color](https://github.com/chiillbro/LC-Python/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -1635,6 +1637,7 @@ LeetCode DSA Practice with Python
 | [3790-fruits-into-baskets-ii](https://github.com/chiillbro/LC-Python/tree/master/3790-fruits-into-baskets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/chiillbro/LC-Python/tree/master/3842-toggle-light-bulbs) |
 | [3893-generate-tag-for-video-caption](https://github.com/chiillbro/LC-Python/tree/master/3893-generate-tag-for-video-caption) |
+| [3894-traffic-signal-color](https://github.com/chiillbro/LC-Python/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
