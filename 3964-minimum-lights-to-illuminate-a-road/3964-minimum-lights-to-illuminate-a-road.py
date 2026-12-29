@@ -11,7 +11,6 @@ class Solution:
 
 
         merged_segments = self.merge_intervals(segments)
-        print("merged_segments", merged_segments)
         
         ans = 0
         cur_start = 0
@@ -19,20 +18,18 @@ class Solution:
             if cur_start >= n:
                 return ans
             i, j = segment
-            print("i, j", i, j)
             cnt = i - cur_start
             if cnt <= 0:
                 cur_start = j+1
                 continue
 
-            print("reached", cnt)
             ans += cnt // 3
             if (cnt % 3) != 0:
                 ans += 1
 
             cur_start = j+1
 
-        cur_start = max(cur_start, merged_segments[-1][1] if merged_segments else 0)
+        # cur_start = max(cur_start, merged_segments[-1][1] if merged_segments else 0)
         ans += (n-cur_start) // 3
         if (n-cur_start) % 3 != 0:
             ans += 1
