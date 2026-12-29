@@ -23,16 +23,17 @@ class Solution:
                 cur_start = j+1
                 continue
 
-            ans += cnt // 3
-            if (cnt % 3) != 0:
-                ans += 1
+            # ans += cnt // 3
+            # if (cnt % 3) != 0:
+            #     ans += 1
+            ans += math.ceil(cnt / 3)
 
             cur_start = j+1
 
-        # cur_start = max(cur_start, merged_segments[-1][1] if merged_segments else 0)
-        ans += (n-cur_start) // 3
-        if (n-cur_start) % 3 != 0:
-            ans += 1
+        # ans += (n-cur_start) // 3
+        # if (n-cur_start) % 3 != 0:
+        #     ans += 1
+        ans += math.ceil((n-cur_start)/3)
     
         return ans
 
